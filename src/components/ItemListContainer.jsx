@@ -1,5 +1,5 @@
-export default function ItemListContainer(){
+export default function ItemListContainer({mensaje}){
     return (
-        <h1>aiuda x3</h1>
+        <h1>{mensaje}</h1>
     );
 }

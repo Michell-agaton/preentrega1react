@@ -1,5 +1,5 @@
 export default function CartWidget(){
     return (
-        <h1>aiuda x2</h1>
+        <h1>carrito aqui</h1>
     );
 }

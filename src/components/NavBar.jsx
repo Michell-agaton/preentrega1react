@@ -5,7 +5,7 @@ export default function NavBar(){
         <div>
             <CartWidget />
         
-            <h1>aiuda</h1>
+            <h1>Cartwidget logo aqui</h1>
 
         </div>
     );
