@@ -1,5 +1,7 @@
 import CartWidget from "./CartWidget";
 import React, { useState, useEffect } from "react";
+import logo from '../assets/logo.png'
+import './Navbar.css'
 
 export default function NavBar(){
     const [categories, setCategories] = useState([]);
@@ -18,7 +20,7 @@ export default function NavBar(){
       <nav class="navbar fixed-top navbar-expand-lg bg-body-tertiary">
         <div class="container-fluid">
 
-          <a class="navbar-brand" href="#">LA MICHI TIENDA</a>
+          <img class="navbar-logo" src={logo}  alt="logo" />
           <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
