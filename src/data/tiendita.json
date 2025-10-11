@@ -1,0 +1,36 @@
+{
+  "categories": [
+    { "id": 1, "nombre": "Electrónica", "slug": "electronica" },
+    { "id": 2, "nombre": "Hogar",       "slug": "hogar" },
+    { "id": 3, "nombre": "Libros",      "slug": "libros" },
+    { "id": 4, "nombre": "Moda",        "slug": "moda" },
+    { "id": 5, "nombre": "Juguetes",    "slug": "juguetes" }
+  ],
+  "products": [
+    { "id": 101, "nombre": "Smartphone X12",        "precio": 699.99,   "stock": 20,    "categorias": [1] },
+    { "id": 102, "nombre": "Auriculares Bluetooth", "precio": 59.99,    "stock": 100,   "categorias": [1] },
+    { "id": 103, "nombre": "Tablet Z Ultra",        "precio": 399.00,   "stock": 15,    "categorias": [1] },
+    { "id": 104, "nombre": "Cámara Deportiva GO",   "precio": 120.00,   "stock": 10,    "categorias": [1] },
+    { "id": 105, "nombre": "Smartwatch Pro",        "precio": 199.99,   "stock": 30,    "categorias": [1] },
+    { "id": 201, "nombre": "Aspiradora Robot",      "precio": 299.90,   "stock": 15,    "categorias": [2] },
+    { "id": 202, "nombre": "Lámpara LED",           "precio": 24.50,    "stock": 35,    "categorias": [2] },
+    { "id": 203, "nombre": "Cafetera Express",      "precio": 89.99,    "stock": 40,    "categorias": [2] },
+    { "id": 204, "nombre": "Silla Ergonómica",      "precio": 149.00,   "stock": 22,    "categorias": [2] },
+    { "id": 205, "nombre": "Purificador de Aire",   "precio": 120.00,   "stock": 18,    "categorias": [2] },
+    { "id": 301, "nombre": "React desde Cero",      "precio": 32.00,    "stock": 80,    "categorias": [3] },
+    { "id": 302, "nombre": "Docker y DevOps",       "precio": 44.00,    "stock": 50,    "categorias": [3] },
+    { "id": 303, "nombre": "Aprende JavaScript",    "precio": 29.95,    "stock": 60,    "categorias": [3] },
+    { "id": 304, "nombre": "CSS Grid & Flexbox",    "precio": 25.00,    "stock": 35,    "categorias": [3] },
+    { "id": 305, "nombre": "Scrum para Equipos",    "precio": 38.00,    "stock": 45,    "categorias": [3] },
+    { "id": 401, "nombre": "Camiseta Algodón",      "precio": 15.50,    "stock": 120,   "categorias": [4] },
+    { "id": 402, "nombre": "Jeans Slim Fit",        "precio": 45.00,    "stock": 80,    "categorias": [4] },
+    { "id": 403, "nombre": "Zapatillas Urbanas",    "precio": 69.99,    "stock": 60,    "categorias": [4] },
+    { "id": 404, "nombre": "Chaqueta Deportiva",    "precio": 85.00,    "stock": 40,    "categorias": [4] },
+    { "id": 405, "nombre": "Bolso de Mano",         "precio": 56.75,    "stock": 55,    "categorias": [4] },
+    { "id": 501, "nombre": "Set de Bloques",        "precio": 34.00,    "stock": 90,    "categorias": [5] },
+    { "id": 502, "nombre": "Rompecabezas 1000pzs",  "precio": 18.25,    "stock": 150,   "categorias": [5] },
+    { "id": 503, "nombre": "Muñeca Interactiva",    "precio": 45.10,    "stock": 50,    "categorias": [5] },
+    { "id": 504, "nombre": "Auto a Control Remoto", "precio": 55.00,    "stock": 40,    "categorias": [5] },
+    { "id": 505, "nombre": "Set Dinosaurio",        "precio": 22.99,    "stock": 70,    "categorias": [5] }
+  ]
+}
