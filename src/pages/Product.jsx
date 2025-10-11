@@ -17,7 +17,7 @@ export default function ProductPage() {
 
     return (
         <>
-            <div className="card mb-3 ">
+            <div className="card card-product mb-3" style={{maxWidth: "540px", margin: "0 auto"}}>
                 <div className="row g-0">
                     <div className="col-md-4">
                     <img src="https://placehold.co/600x400" className="img-fluid rounded-start"/>
