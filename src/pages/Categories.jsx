@@ -2,6 +2,7 @@
 import { Form, useParams } from "react-router-dom";
 import PageLayout from "@components/layout/PageLayout";
 
+import '@styles/styles.css';
 
 import ProductCard from "@ui/ProductCard";
 // Llamamos al json para cargar la tiendita
@@ -31,11 +32,10 @@ export default function CategoriesPage({products}) {
 
     return (
         <>
-            <h2> { categoriaName.toUpperCase() } </h2>
-
-            <div className="row">
-                { ListProducts }
-            </div>
+                <h2> { categoriaName.toUpperCase() } </h2>
+                <div className="row">
+                    { ListProducts }
+                </div> 
         </>
     );
 }

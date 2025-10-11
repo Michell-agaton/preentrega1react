@@ -11,8 +11,6 @@ export default function PageLayout() {
             <main className="container" style={{ marginTop: "30px" }}>
                 <Outlet />
             </main>
-                
-            {/* <Footer/> Opcional. */}
             
         </>
     );

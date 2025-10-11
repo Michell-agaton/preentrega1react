@@ -1,0 +1,40 @@
+body{
+    background-image: url('@assets/homeBackground.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.card{
+    width: 18rem;
+    display: flex;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+
+.row{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+
+}
+
+h1, h2 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 4rem;
+
+}
+
+header {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+.container-fluid {
+    width: 100%;
+    padding-right: 0;
+    padding-left: 0;
+}
+

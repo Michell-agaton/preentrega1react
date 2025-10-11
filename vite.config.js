@@ -12,7 +12,7 @@ export default defineConfig({
       '@assets': '/src/assets',
       '@styles': '/src/styles',  
       '@ui': '/src/components/ui',
-      '@data': '/src/data', 
+      '@data': '/src/data',
     }
   },
   server: {

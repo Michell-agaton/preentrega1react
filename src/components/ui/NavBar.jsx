@@ -40,5 +40,7 @@ export default function NavBar({categories}){
           </div>
         </div>
       </nav>
+
+      
     );
 }
